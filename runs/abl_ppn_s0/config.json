@@ -1,0 +1,79 @@
+{
+  "ppo": {
+    "arch": "hpa",
+    "critic_arch": null,
+    "use_preprocnorm": true,
+    "use_type_enc": false,
+    "d": 64,
+    "n_layers": 2,
+    "n_heads": 4,
+    "d_ff": 128,
+    "dropout": 0.1,
+    "mlp_hidden": 256,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "epochs": 10,
+    "max_grad_norm": 0.5,
+    "gamma": 0.99,
+    "lam": 0.95,
+    "clip": 0.2,
+    "vf_coef": 0.5,
+    "ent_coef": 0.01,
+    "log_std_init": -2.0,
+    "reward_scale": 0.1,
+    "episodes": 400,
+    "episodes_per_update": 1,
+    "seed": 0,
+    "threads": 2,
+    "device": "auto"
+  },
+  "env": {
+    "Ix": 0.5,
+    "Iy": 0.5,
+    "Iz": 0.7,
+    "kf": [
+      0.3,
+      0.3,
+      0.3
+    ],
+    "dt": 0.005,
+    "max_steps": 4000,
+    "Kp": [
+      200.0,
+      200.0,
+      150.0
+    ],
+    "Ki": [
+      0.8,
+      1.0,
+      1.2
+    ],
+    "Kd": [
+      5.0,
+      6.0,
+      5.0
+    ],
+    "H": 64,
+    "P": 128,
+    "action_scale": [
+      5.0,
+      5.0,
+      5.0
+    ],
+    "kappa": 100.0,
+    "chi": 0.001,
+    "varpi": 0.1,
+    "penalize_total_u": true,
+    "init_angle_std_deg": 5.0,
+    "init_rate_std": 0.2,
+    "max_angle_deg": 60.0,
+    "max_rate": 15.0,
+    "term_penalty": 200.0,
+    "disturbance": true,
+    "random_dist_phase": false,
+    "random_reference": false,
+    "rk4": true,
+    "normalize_obs": true,
+    "pid_d_on_measurement": true
+  }
+}

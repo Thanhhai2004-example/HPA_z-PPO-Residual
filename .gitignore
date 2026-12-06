@@ -1,0 +1,18 @@
+# Paper PDF (Elsevier copyright) - cite the DOI instead
+*.pdf
+!results/paper/*.pdf
+
+# Report files (personal information)
+bao_cao/*.docx
+~$*.docx
+
+# Python
+__pycache__/
+*.pyc
+*.tmp
+
+# Resume checkpoints (only needed for --resume)
+state.pt
+
+# Personal info for the report builder
+bao_cao/personal.py

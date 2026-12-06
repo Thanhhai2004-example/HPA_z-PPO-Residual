@@ -1,0 +1,5 @@
+* text=auto
+*.png binary
+*.pt binary
+*.npz binary
+*.mp4 binary

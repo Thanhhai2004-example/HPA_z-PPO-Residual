@@ -1,0 +1,23 @@
+PPO: PPOConfig(arch='hpa', critic_arch='mlp', use_preprocnorm=True, use_type_enc=True, d=64, n_layers=2, n_heads=4, d_ff=128, dropout=0.1, mlp_hidden=256, batch_size=64, lr=0.001, epochs=4, max_grad_norm=0.5, gamma=0.99, lam=0.95, clip=0.2, vf_coef=0.5, ent_coef=0.0, log_std_init=-2.0, reward_scale=0.1, episodes=100, episodes_per_update=1, seed=0, threads=1) 
+ENV: EnvConfig(Ix=0.5, Iy=0.5, Iz=0.7, kf=(0.3, 0.3, 0.3), dt=0.005, max_steps=4000, Kp=(200.0, 200.0, 150.0), Ki=(0.8, 1.0, 1.2), Kd=(5.0, 6.0, 5.0), H=16, P=32, action_scale=(5.0, 5.0, 5.0), kappa=100.0, chi=0.001, varpi=0.1, penalize_total_u=False, init_angle_std_deg=5.0, init_rate_std=0.2, max_angle_deg=60.0, max_rate=15.0, term_penalty=200.0, disturbance=True, random_dist_phase=False, random_reference=False, rk4=True, pid_d_on_measurement=True)
+[hpa] ep    1  ret   -18852.3  steps 4000  vl 32.827 kl 0.0284 std 0.134  t    22.7s
+[hpa] ep    2  ret   -19132.5  steps 4000  vl 14.172 kl 0.0203 std 0.133  t    45.6s
+[hpa] ep    3  ret   -19736.1  steps 4000  vl 15.766 kl 0.0162 std 0.132  t    70.8s
+[hpa] ep    4  ret   -18734.5  steps 4000  vl 7.528 kl 0.0148 std 0.133  t    93.9s
+[hpa] ep    5  ret   -19100.3  steps 4000  vl 8.923 kl 0.0110 std 0.132  t   117.6s
+[hpa] ep    6  ret   -18976.0  steps 4000  vl 7.819 kl 0.0123 std 0.129  t   140.1s
+[hpa] ep    7  ret   -18651.3  steps 4000  vl 6.082 kl 0.0114 std 0.126  t   162.2s
+[hpa] ep    8  ret   -18745.0  steps 4000  vl 6.037 kl 0.0089 std 0.125  t   184.6s
+[hpa] ep    9  ret   -18855.2  steps 4000  vl 6.035 kl 0.0082 std 0.125  t   207.2s
+[hpa] ep   10  ret   -18818.4  steps 4000  vl 6.035 kl 0.0070 std 0.124  t   230.6s
+[hpa] ep   11  ret   -18800.7  steps 4000  vl 5.542 kl 0.0064 std 0.122  t   253.6s
+[hpa] ep   12  ret   -18749.1  steps 4000  vl 5.226 kl 0.0074 std 0.120  t   277.1s
+[hpa] ep   13  ret   -18741.3  steps 4000  vl 5.159 kl 0.0071 std 0.119  t   300.8s
+[hpa] ep   14  ret   -18570.1  steps 4000  vl 4.619 kl 0.0049 std 0.118  t   371.1s
+[hpa] ep   15  ret   -18551.0  steps 4000  vl 4.389 kl 0.0088 std 0.117  t   440.6s
+[hpa] ep   16  ret   -18730.8  steps 4000  vl 4.472 kl 0.0058 std 0.116  t   508.9s
+[hpa] ep   17  ret   -19314.2  steps 4000  vl 8.663 kl 0.0069 std 0.115  t   580.2s
+[hpa] ep   18  ret   -18853.3  steps 4000  vl 4.952 kl 0.0064 std 0.114  t   650.6s
+[hpa] ep   19  ret   -19126.2  steps 4000  vl 7.189 kl 0.0053 std 0.113  t   683.7s
+[hpa] ep   20  ret   -18517.4  steps 4000  vl 5.004 kl 0.0063 std 0.113  t   706.8s
+[hpa] ep   21  ret   -18726.3  steps 4000  vl 4.810 kl 0.0065 std 0.111  t   730.1s

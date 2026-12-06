@@ -1,0 +1,10 @@
+torch>=2.1
+numpy
+matplotlib
+gymnasium
+# optional
+stable-baselines3   # train_baselines.py
+mavsdk              # sitl/offboard_mavsdk.py
+pybullet            # visualize.py (rendering only; no Windows wheel -> compiled with MSVC Build Tools)
+imageio             # visualize.py --mode video
+imageio-ffmpeg      # visualize.py --mode video (bundles ffmpeg)
